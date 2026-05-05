@@ -1,0 +1,89 @@
+// ============================================
+// AutoTrain 模型工厂 - Light Workflow Tokens
+// ============================================
+
+$bg-base: #f3f6fb;
+$bg-card: rgba(255, 255, 255, 0.84);
+$bg-elevated: #ffffff;
+$bg-soft: #eef3f9;
+$bg-active: #e7efff;
+
+$accent: #155eef;
+$accent-light: #2c72ff;
+$accent-dark: #1245bc;
+$accent-dim: rgba(21, 94, 239, 0.08);
+
+$success: #16a34a;
+$warning: #d97706;
+$danger: #dc2626;
+$info: #2563eb;
+
+$text-primary: #10233f;
+$text-regular: #55657d;
+$text-secondary: #7d8ba1;
+$text-disabled: #a5b1c2;
+$text-inverse: #ffffff;
+
+$border-base: rgba(15, 23, 42, 0.08);
+$border-light: rgba(15, 23, 42, 0.06);
+$border-strong: rgba(15, 23, 42, 0.14);
+
+$status-pending: #7d8ba1;
+$status-running: #155eef;
+$status-completed: #16a34a;
+$status-failed: #dc2626;
+$status-cancelled: #94a3b8;
+$status-queued: #2563eb;
+$status-testing: #2563eb;
+$status-verified: #16a34a;
+$status-deployed: #0f766e;
+$status-deprecated: #94a3b8;
+$status-archived: #94a3b8;
+
+$shadow-sm: 0 8px 20px rgba(16, 35, 63, 0.06);
+$shadow-md: 0 18px 48px rgba(16, 35, 63, 0.08);
+$shadow-lg: 0 28px 72px rgba(16, 35, 63, 0.12);
+$shadow-glow: 0 10px 26px rgba(21, 94, 239, 0.16);
+
+$font-ui: 'IBM Plex Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+$font-mono: 'IBM Plex Mono', 'JetBrains Mono', 'Consolas', monospace;
+
+$fs-xs: 11px;
+$fs-sm: 12px;
+$fs-base: 14px;
+$fs-md: 15px;
+$fs-lg: 16px;
+$fs-xl: 18px;
+$fs-2xl: 22px;
+$fs-3xl: 28px;
+$fs-4xl: 36px;
+
+$fw-normal: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+
+$sp-1: 4px;
+$sp-2: 8px;
+$sp-3: 12px;
+$sp-4: 16px;
+$sp-5: 20px;
+$sp-6: 24px;
+$sp-8: 32px;
+$sp-10: 40px;
+
+$r-sm: 10px;
+$r-md: 14px;
+$r-lg: 18px;
+$r-xl: 24px;
+$r-full: 9999px;
+
+$sidebar-w: 280px;
+$sidebar-collapsed-w: 72px;
+$topbar-h: 92px;
+
+$dur-fast: 150ms;
+$dur-base: 240ms;
+$ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+$chart-palette: (#155eef, #16a34a, #f59e0b, #dc2626, #2563eb, #14b8a6, #7c3aed, #0f766e);

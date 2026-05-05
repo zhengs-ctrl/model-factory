@@ -1,0 +1,309 @@
+// ============================================
+// ModelFactory 全局样式
+// ============================================
+
+@import './variables.scss';
+
+// ========== CSS Reset 基础重置 ==========
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: $font-family-ui;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+  color: $color-text-primary;
+  background-color: $color-bg-main;
+  overflow-x: hidden;
+}
+
+// ========== 滚动条样式 ==========
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: $radius-md;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: $radius-md;
+  transition: background $duration-base $easing-ease-out;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+
+  &:active {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+// Firefox 滚动条
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) rgba(255, 255, 255, 0.03);
+}
+
+// ========== 基础排版 ==========
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+  color: $color-text-primary;
+}
+
+h1 { font-size: $font-size-4xl; }
+h2 { font-size: $font-size-3xl; }
+h3 { font-size: $font-size-2xl; }
+h4 { font-size: $font-size-xl; }
+h5 { font-size: $font-size-lg; }
+h6 { font-size: $font-size-md; }
+
+p {
+  margin-bottom: $spacing-md;
+  color: $color-text-secondary;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+  transition: color $duration-fast $easing-ease-out;
+
+  &:hover {
+    color: $color-primary-light;
+  }
+}
+
+code, kbd, samp {
+  font-family: $font-family-mono;
+  font-size: 0.9em;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 6px;
+  border-radius: $radius-sm;
+}
+
+pre {
+  font-family: $font-family-mono;
+  font-size: $font-size-sm;
+  background: $color-bg-card;
+  border: 1px solid $color-border-light;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  overflow-x: auto;
+  line-height: $line-height-relaxed;
+}
+
+// ========== 全局工具类 ==========
+
+.text-primary { color: $color-primary !important; }
+.text-success { color: $color-success !important; }
+.text-warning { color: $color-warning !important; }
+.text-error { color: $color-error !important; }
+.text-info { color: $color-info !important; }
+.text-secondary { color: $color-text-secondary !important; }
+.text-disabled { color: $color-text-disabled !important; }
+
+.bg-primary { background-color: $color-primary !important; }
+.bg-card { background-color: $color-bg-card !important; }
+.bg-hover { background-color: $color-bg-hover !important; }
+
+.font-mono { font-family: $font-family-mono !important; }
+.font-semibold { font-weight: $font-weight-semibold !important; }
+.font-bold { font-weight: $font-weight-bold !important; }
+
+// 间距工具类
+.mt-xs { margin-top: $spacing-xs !important; }
+.mt-sm { margin-top: $spacing-sm !important; }
+.mt-md { margin-top: $spacing-md !important; }
+.mt-lg { margin-top: $spacing-lg !important; }
+.mt-xl { margin-top: $spacing-xl !important; }
+
+.mb-xs { margin-bottom: $spacing-xs !important; }
+.mb-sm { margin-bottom: $spacing-sm !important; }
+.mb-md { margin-bottom: $spacing-md !important; }
+.mb-lg { margin-bottom: $spacing-lg !important; }
+.mb-xl { margin-bottom: $spacing-xl !important; }
+
+.p-xs { padding: $spacing-xs !important; }
+.p-sm { padding: $spacing-sm !important; }
+.p-md { padding: $spacing-md !important; }
+.p-lg { padding: $spacing-lg !important; }
+.p-xl { padding: $spacing-xl !important; }
+
+// Flex 工具类
+.flex { display: flex !important; }
+.flex-col { flex-direction: column !important; }
+.items-center { align-items: center !important; }
+.justify-center { justify-content: center !important; }
+.justify-between { justify-content: space-between !important; }
+.gap-xs { gap: $spacing-xs !important; }
+.gap-sm { gap: $spacing-sm !important; }
+.gap-md { gap: $spacing-md !important; }
+.gap-lg { gap: $spacing-lg !important; }
+
+// ========== 过渡动画 ==========
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity $duration-base $easing-ease-out;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.slide-fade-enter-active {
+  transition: all $duration-base $easing-ease-out;
+}
+
+.slide-fade-leave-active {
+  transition: all $duration-fast $easing-ease-in;
+}
+
+.slide-fade-enter-from {
+  transform: translateX(-10px);
+  opacity: 0;
+}
+
+.slide-fade-leave-to {
+  transform: translateX(10px);
+  opacity: 0;
+}
+
+// ========== Element Plus 样式覆盖 ==========
+
+// Element Plus theme override via CSS variables
+:root {
+  --el-color-primary: #{$color-primary};
+  --el-color-primary-light-3: #{$color-primary-light};
+  --el-color-primary-light-5: #{rgba(0, 212, 255, 0.5)};
+  --el-color-primary-light-7: #{rgba(0, 212, 255, 0.3)};
+  --el-color-primary-light-9: #{rgba(0, 212, 255, 0.1)};
+  --el-color-primary-dark-2: #{$color-primary-dark};
+  --el-bg-color: #{$color-bg-main};
+  --el-bg-color-overlay: #{$color-bg-card};
+  --el-text-color-primary: #{$color-text-primary};
+  --el-text-color-regular: #{$color-text-secondary};
+  --el-border-color: #{$color-border-light};
+  --el-border-color-light: #{$color-border-light};
+  --el-fill-color-blank: #{$color-bg-card};
+}
+
+// 深色主题覆盖
+.el-button {
+  &.el-button--primary {
+    --el-button-bg-color: #{$color-primary};
+    --el-button-border-color: #{$color-primary};
+    --el-button-text-color: #{$color-text-inverse};
+    --el-button-hover-bg-color: #{$color-primary-light};
+    --el-button-hover-border-color: #{$color-primary-light};
+    --el-button-active-bg-color: #{$color-primary-dark};
+    --el-button-active-border-color: #{$color-primary-dark};
+  }
+}
+
+.el-input {
+  --el-input-bg-color: #{$input-bg};
+  --el-input-text-color: #{$color-text-primary};
+  --el-input-border-color: #{$input-border-color};
+  --el-input-focus-border-color: #{$input-border-color-focus};
+
+  .el-input__wrapper {
+    background-color: $input-bg;
+    box-shadow: 0 0 0 1px $input-border-color inset;
+    transition: all $duration-fast $easing-ease-out;
+
+    &:hover {
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+    }
+
+    &.is-focus {
+      box-shadow: 0 0 0 1px $color-primary inset;
+    }
+  }
+}
+
+.el-table {
+  --el-table-bg-color: #{$color-bg-card};
+  --el-table-tr-bg-color: #{$color-bg-card};
+  --el-table-header-bg-color: #{$color-bg-hover};
+  --el-table-row-hover-bg-color: #{$table-hover-bg};
+  --el-table-border-color: #{$table-border-color};
+  --el-table-text-color: #{$color-text-primary};
+  --el-table-header-text-color: #{$color-text-secondary};
+
+  background-color: $color-bg-card;
+
+  th {
+    background-color: $color-bg-hover !important;
+  }
+
+  tr {
+    height: $table-row-height;
+
+    &:hover > td {
+      background-color: $table-hover-bg !important;
+    }
+  }
+}
+
+.el-card {
+  --el-card-bg-color: #{$card-bg};
+  --el-card-border-color: #{$card-border-color};
+
+  background-color: $card-bg;
+  border-color: $card-border-color;
+}
+
+.el-dialog {
+  --el-dialog-bg-color: #{$modal-bg};
+  --el-box-shadow: #{$shadow-xl};
+
+  background-color: $modal-bg;
+}
+
+// ========== 脉冲动画（用于进行中状态） ==========
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+// ========== 加载动画 ==========
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}

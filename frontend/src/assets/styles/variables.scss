@@ -1,0 +1,215 @@
+// ============================================
+// ModelFactory 设计系统 - Design Tokens
+// 深色工业科技风格 (Dark Industrial Tech)
+// ============================================
+
+// ========== 颜色系统 Colors ==========
+
+// 背景色
+$color-bg-main: #0f1419;           // 主背景 - 深邃暗蓝灰
+$color-bg-card: #1a2332;           // 卡片背景 - 稍浅的暗蓝灰
+$color-bg-hover: #243447;          // 悬停背景 - 中等深度的蓝灰
+$color-bg-active: #2d4156;         // 激活背景
+
+// 主色调 - 亮青蓝
+$color-primary: #00d4ff;           // 主色 - 亮青蓝
+$color-primary-light: #33e0ff;     // 主色浅色
+$color-primary-dark: #00b8de;      // 主色深色
+$color-primary-dim: rgba(0, 212, 255, 0.15);  // 主色淡化（用于背景）
+
+// 功能色
+$color-success: #00c853;           // 成功 - 暗绿
+$color-success-light: #5efc80;
+$color-warning: #ff9100;           // 警告 - 琥珀
+$color-warning-light: #ffbe33;
+$color-error: #ff1744;             // 错误 - 玫红
+$color-error-light: #ff6b6b;
+$color-info: #448aff;              // 信息 - 亮蓝
+
+// 文本色
+$color-text-primary: #e8eaed;      // 主要文字 - 近白
+$color-text-secondary: #9aa0a6;    // 次要文字 - 中灰
+$color-text-disabled: #5f6368;     // 禁用文字 - 深灰
+$color-text-inverse: #0f1419;      // 反白文字（在亮色背景上）
+
+// 边框色
+$color-border-light: rgba(255, 255, 255, 0.06);   // 浅边框
+$color-border-medium: rgba(255, 255, 255, 0.12);  // 中等边框
+$color-border-dark: rgba(255, 255, 255, 0.18);    // 深边框
+
+// 状态色（用于 StatusTag）
+$color-status-pending: #9aa0a6;
+$color-status-running: #00d4ff;
+$color-status-completed: #00c853;
+$color-status-failed: #ff1744;
+$color-status-discarded: #5f6368;
+$color-status-testing: #448aff;
+$color-status-verified: #00c853;
+$color-status-deployed: #00e676;
+$color-status-deprecated: #5f6368;
+
+// ========== 阴影系统 Shadows ==========
+
+// 内嵌式阴影（Inset Shadow） - 用于创造深度感
+$shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+$shadow-inset-md: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+$shadow-inset-lg: inset 0 4px 8px rgba(0, 0, 0, 0.5);
+
+// 投影（用于悬浮元素）
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
+$shadow-md: 0 4px 8px rgba(0, 0, 0, 0.5);
+$shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.6);
+$shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.7);
+
+// 发光效果（用于强调）
+$shadow-glow-primary: 0 0 12px rgba(0, 212, 255, 0.4);
+$shadow-glow-success: 0 0 12px rgba(0, 200, 83, 0.4);
+$shadow-glow-error: 0 0 12px rgba(255, 23, 68, 0.4);
+
+// ========== 字体系统 Typography ==========
+
+$font-family-ui: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-family-mono: 'JetBrains Mono', 'Consolas', 'Monaco', monospace;
+
+$font-size-xs: 11px;
+$font-size-sm: 12px;
+$font-size-base: 13px;
+$font-size-md: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 18px;
+$font-size-2xl: 20px;
+$font-size-3xl: 24px;
+$font-size-4xl: 30px;
+
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$line-height-tight: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// ========== 间距系统 Spacing ==========
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$spacing-xl: 20px;
+$spacing-2xl: 24px;
+$spacing-3xl: 32px;
+$spacing-4xl: 40px;
+
+// ========== 圆角系统 Border Radius ==========
+
+$radius-sm: 2px;
+$radius-md: 4px;       // 主要圆角 - 紧凑工业感
+$radius-lg: 6px;
+$radius-xl: 8px;
+$radius-full: 9999px;
+
+// ========== 动画系统 Animation ==========
+
+$duration-fast: 150ms;
+$duration-base: 250ms;
+$duration-slow: 350ms;
+
+$easing-linear: linear;
+$easing-ease: ease;
+$easing-ease-in: ease-in;
+$easing-ease-out: ease-out;
+$easing-ease-in-out: ease-in-out;
+
+// ========== 布局系统 Layout ==========
+
+$layout-sidebar-width: 220px;
+$layout-sidebar-collapsed-width: 64px;
+$layout-topbar-height: 48px;
+$layout-footer-height: 0px;  // 无底部栏
+
+// 响应式断点
+$breakpoint-xs: 480px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 1024px;
+$breakpoint-lg: 1280px;
+$breakpoint-xl: 1600px;
+
+// ========== 组件特定变量 ==========
+
+// 表格
+$table-row-height: 48px;
+$table-cell-padding: $spacing-md $spacing-lg;
+$table-border-color: $color-border-light;
+$table-header-bg: $color-bg-hover;
+$table-stripe-bg: rgba(255, 255, 255, 0.02);
+$table-hover-bg: rgba(0, 212, 255, 0.05);
+
+// 按钮
+$button-padding-sm: $spacing-xs $spacing-md;
+$button-padding-md: $spacing-sm $spacing-lg;
+$button-padding-lg: $spacing-md $spacing-xl;
+$button-height-sm: 28px;
+$button-height-md: 32px;
+$button-height-lg: 36px;
+
+// 输入框
+$input-padding: $spacing-sm $spacing-md;
+$input-height: 32px;
+$input-border-color: $color-border-medium;
+$input-border-color-focus: $color-primary;
+$input-bg: $color-bg-card;
+$input-bg-disabled: rgba(255, 255, 255, 0.03);
+
+// 卡片
+$card-padding: $spacing-xl;
+$card-bg: $color-bg-card;
+$card-border-color: $color-border-light;
+$card-border-radius: $radius-md;
+$card-shadow: $shadow-sm;
+
+// Modal/Dialog
+$modal-mask-bg: rgba(15, 20, 25, 0.75);
+$modal-bg: $color-bg-card;
+$modal-border-radius: $radius-lg;
+
+// Tabs
+$tab-padding: $spacing-md $spacing-lg;
+$tab-height: 40px;
+$tab-border-color: $color-border-light;
+$tab-active-color: $color-primary;
+
+// Badge/Tag
+$badge-padding: 2px 8px;
+$badge-border-radius: $radius-sm;
+$badge-font-size: $font-size-xs;
+
+// Progress
+$progress-height: 4px;
+$progress-bg: rgba(255, 255, 255, 0.06);
+$progress-fill-bg: $color-primary;
+
+// ========== Z-index 系统 ==========
+
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+
+// ========== ECharts 图表色板 ==========
+
+$chart-colors: (
+  #00d4ff,  // 亮青蓝
+  #00c853,  // 暗绿
+  #ff9100,  // 琥珀
+  #ff1744,  // 玫红
+  #448aff,  // 亮蓝
+  #e040fb,  // 紫色
+  #00e676,  // 亮绿
+  #ffab40,  // 橙色
+  #536dfe,  // 靛蓝
+  #ff6e40,  // 深橙
+);

@@ -1,0 +1,6 @@
+Example YOLO annotation line:
+
+1 0.3450 0.5200 0.1800 0.2400
+
+Replace this file with one `.txt` label file per image.
+The label file name must match the image file name.

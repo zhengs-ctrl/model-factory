@@ -1,0 +1,7 @@
+Put your validation images in this folder.
+
+Examples:
+- image_101.jpg
+- image_102.png
+
+Remove this file before creating the final dataset zip if you want a clean dataset package.
